@@ -17,6 +17,8 @@
 // Main Sites
 // @match        *://derpibooru.org/*
 // @match        *://*.derpibooru.org/*
+// @match        *://lyrabooru.org/*
+// @match        *://*.lyrabooru.org/*
 // @match        *://manebooru.art/*
 // @match        *://*.manebooru.art/*
 // @match        *://ponerpics.org/*
@@ -58,6 +60,7 @@
 
     const SITE_CONFIG = {
         'derpibooru.org': 'https://raw.githubusercontent.com/PixelSpark987/Filter-Zero/refs/heads/main/Main%20Sites/Derpibooru-Tags.list',
+        'lyrabooru.org':  'https://raw.githubusercontent.com/PixelSpark987/Filter-Zero/refs/heads/main/Main%20Sites/Lyrabooru-Tags.list',
         'manebooru.art':  'https://raw.githubusercontent.com/PixelSpark987/Filter-Zero/refs/heads/main/Main%20Sites/Manebooru-Tags.list',
         'ponerpics.org':  'https://raw.githubusercontent.com/PixelSpark987/Filter-Zero/refs/heads/main/Main%20Sites/Ponerpics-Tags.list',
         'tantabus.ai':    'https://raw.githubusercontent.com/PixelSpark987/Filter-Zero/refs/heads/main/Main%20Sites/Tantabus-Tags.list',
