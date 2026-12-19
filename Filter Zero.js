@@ -2,7 +2,7 @@
 // @name         Filter Zero
 // @description  A custom CSS blur applied to specified tags in Philomena booru sites, originally intended to bypass Twibooru's 128-tag limit for spoilered and hidden tags.
 // @author       PixelSpark987 - https://is.gd/PS987
-// @version      2026-12-15_01
+// @version      2026-12-18_01
 // @icon         https://is.gd/TwibooruSVG
 // @downloadURL  https://raw.githubusercontent.com/PixelSpark987/Filter-Zero/refs/heads/main/Filter%20Zero.js
 // @updateURL    https://raw.githubusercontent.com/PixelSpark987/Filter-Zero/refs/heads/main/Filter%20Zero.js
@@ -35,6 +35,8 @@
 // @match        *://*.cutepa.ws/*
 // @match        *://furbooru.org/*
 // @match        *://*.furbooru.org/*
+// @match        *://mobius.social/*
+// @match        *://*.mobius.social/*
 // ==/UserScript==
 
 // Immediately Invoked Function Expression (IIFE) to isolate variables and avoid polluting global scope
@@ -67,7 +69,8 @@
         'twibooru.org':   'https://raw.githubusercontent.com/PixelSpark987/Filter-Zero/refs/heads/main/Main%20Sites/Twibooru-Tags.list',
         'beastforge.org': 'https://raw.githubusercontent.com/PixelSpark987/Filter-Zero/refs/heads/main/Other%20Sites/BeastForge-Tags.list',
         'cutepa.ws':      'https://raw.githubusercontent.com/PixelSpark987/Filter-Zero/refs/heads/main/Other%20Sites/CutePaws-Tags.list',
-        'furbooru.org':   'https://raw.githubusercontent.com/PixelSpark987/Filter-Zero/refs/heads/main/Other%20Sites/Furbooru-Tags.list'
+        'furbooru.org':   'https://raw.githubusercontent.com/PixelSpark987/Filter-Zero/refs/heads/main/Other%20Sites/Furbooru-Tags.list',
+        'mobius.social':  'https://raw.githubusercontent.com/PixelSpark987/Filter-Zero/refs/heads/main/Other%20Sites/Mobius-Tags.list'
     };
 
     // =========================================================================
